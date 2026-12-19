@@ -18,7 +18,7 @@
             
             <div class="field">
                 <label>Select Audio (.mp3 / .wav)</label>
-                <input type="file" id="audioFile" accept="audio/*">
+                <input type="file" id="audioFile" accept=".mp3,.wav,audio/mpeg,audio/wav">
             </div>
 
             <div class="field">
@@ -40,6 +40,14 @@
         <div id="resultBox" class="hidden">
             <h3>Study Guide</h3>
             <div id="output"></div>
+        </div>
+
+        <div class="history-box">
+            <div class="history-head">
+                <h3>Past Summaries</h3>
+                <button id="refreshBtn" class="small-btn">Refresh</button>
+            </div>
+            <ul id="historyList"></ul>
         </div>
     </div>
 
